@@ -27,7 +27,7 @@ export the resulting state back to the ECS.
 - `World` owns addons acquired by systems or through
   `GetPhysicsShapes()`/`GetPhysicsConfiguration()`.
 - `PhysicsShapes` owns every registered shape and convex-hull vertex buffer.
-- `PhysicsFrame`, `PhysicsQueryIndex`, `SweepBroadphase`, `ParticleFrame`, and
+- `PhysicsFrame`, `PhysicsQueryIndex`, `ParticleFrame`, and
   `ParticleSpatialHash` own reusable native buffers.
 - A `SystemStage` owns initialized system lifetimes; dispose it before the
   world.
